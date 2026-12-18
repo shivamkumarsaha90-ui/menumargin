@@ -3,7 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>MenuMargin v2 — Delivery App Profit &amp; Menu Pricing OS</title>
+  <title>MenuMargin v2 — Delivery App Profit &amp; Menu Pricing OS</title> 
+  <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#0f172a">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MenuMargin">
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js', { scope: './' })
+        .catch((err) => console.log('SW registration failed:', err));
+    });
+  }
+</script>
 
   <!--
     ==========================================================================
