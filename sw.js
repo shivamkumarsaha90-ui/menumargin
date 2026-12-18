@@ -1,9 +1,9 @@
-const CACHE_NAME = 'menumargin-pwa-v1';
+const CACHE_NAME = 'menumargin-pwa-v2';
 const APP_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icon-192.png',
+
   './icon-512.png'
 ];
 
