@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shivamkumarsaha90-ui.github.io/menumargin/sitemap.xml
